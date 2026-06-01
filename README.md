@@ -9,4 +9,6 @@ Currently in 1st year CS — building real products.
 - 🧳 [TripMate](https://tripmate-web-omega.vercel.app) — Travel manager app (SIH 2025)
 - 💪 [Gym Explorer](https://github.com/RajaJi007/GYM_EXERCISE_EXPLORER) — 3000+ exercise discovery app
 
-📫 Available for freelance — [reach me here](rajaharsh485@gmail.com)
+📫 Available for freelance — [rajaharsh485@gmail.com](mailto:rajaharsh485@gmail.com)
+
+🌐 [Portfolio](https://portfolio-blush-theta-86.vercel.app)
