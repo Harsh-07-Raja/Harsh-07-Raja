@@ -1,21 +1,47 @@
-# Hey, I'm Harsh Raja 👋
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-hero-dark.svg">
+  <img alt="An isometric island for Harsh Raja, made of 365 tiles, one per day of the last year: 142 contributions on 19 active days. The summit is the best day, 22 on 1 January 2027. Buildings stand for repolens-ai, joplin-plugin-attachment-audit, GYM_EXERCISE_EXPLORER, tripmate-web." src="./assets/islet-hero-light.svg" width="100%">
+</picture>
+</p>
 
-CS undergraduate & open-source contributor based in Haryana, India.  
-Currently focused on **cloud-native tooling, full-stack TypeScript/React, Go, and developer tools** — actively contributing toward **LFX Mentorship & GSoC**.
+<p align="center"><b>Harsh Raja</b><br>Open-source contributor (Meshery/CNCF) · TypeScript, React, Node.js · Exploring LFX &amp; GSoC</p>
 
-### Open-Source Contributions (`10` merged · `7` open)
-- **[meshery/meshery](https://github.com/meshery/meshery)** *(CNCF)* — **5 merged PRs** ([#27844](https://github.com/meshery/meshery/pull/27844), [#27999](https://github.com/meshery/meshery/pull/27999), [#28010](https://github.com/meshery/meshery/pull/28010), [#28117](https://github.com/meshery/meshery/pull/28117), [#28125](https://github.com/meshery/meshery/pull/28125)) · **1 open Go PR** ([#28087](https://github.com/meshery/meshery/pull/28087))
-- **[HiAi-gg/hiai-observe](https://github.com/HiAi-gg/hiai-observe)** — **5 merged PRs** ([#23](https://github.com/HiAi-gg/hiai-observe/pull/23), [#36](https://github.com/HiAi-gg/hiai-observe/pull/36), [#39](https://github.com/HiAi-gg/hiai-observe/pull/39), [#40](https://github.com/HiAi-gg/hiai-observe/pull/40), [#48](https://github.com/HiAi-gg/hiai-observe/pull/48))
-- **[RocketChat/EmbeddedChat](https://github.com/RocketChat/EmbeddedChat)** — **6 open bug-fix PRs** ([#1595](https://github.com/RocketChat/EmbeddedChat/pull/1595), [#1597](https://github.com/RocketChat/EmbeddedChat/pull/1597), [#1599](https://github.com/RocketChat/EmbeddedChat/pull/1599), [#1620](https://github.com/RocketChat/EmbeddedChat/pull/1620), [#1629](https://github.com/RocketChat/EmbeddedChat/pull/1629), [#1631](https://github.com/RocketChat/EmbeddedChat/pull/1631)) & 6 bug reports
+<p align="center"><a href="https://portfolio-blush-theta-86.vercel.app/"><img src="./assets/links/website.svg" alt="portfolio-blush-theta-86.vercel.app" height="28"></a></p>
 
-### Featured Projects
-- **[repolens-ai](https://github.com/Harsh-07-Raja/repolens-ai)** — AI codebase RAG & automated GitHub PR reviewer (`TypeScript`, `Express`, `Prisma`, `pgvector`, `BullMQ`)
-- **[joplin-plugin-attachment-audit](https://github.com/Harsh-07-Raja/joplin-plugin-attachment-audit)** — TypeScript plugin for Joplin Desktop that detects unavailable, missing, and orphaned attachments
-- **[TripMate](https://github.com/Harsh-07-Raja/tripmate-web)** ([Live](https://tripmate-web-omega.vercel.app)) — Smart travel manager app (SIH 2025)
-- **[Gym Exercise Explorer](https://github.com/Harsh-07-Raja/GYM_EXERCISE_EXPLORER)** ([Live](https://gym-exercise-explorer.vercel.app/)) — Search/filter 3,000+ workouts
+#### Survey of the island
 
-### Stack
-`TypeScript` · `React` · `Go` · `JavaScript` · `Node.js` · `Express` · `Prisma` · `Python` · `PostgreSQL / pgvector` · `HTML/CSS` · `Git & GitHub`
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-panel-dark.svg">
+  <img alt="Contributions by month: FEB 0, MAR 5, APR 20, MAY 6, JUN 10, JUL 0, AUG 0, SEP 0, OCT 0, NOV 33, DEC 43, JAN 25. Languages: HTML 39%, TypeScript 33%, JavaScript 23%, CSS 5%." src="./assets/islet-panel-light.svg" width="100%">
+</picture>
+</p>
 
----
-📫 [rajaharsh485@gmail.com](mailto:rajaharsh485@gmail.com) · 🌐 [Portfolio](https://portfolio-blush-theta-86.vercel.app)
+#### Landmarks
+
+- **[repolens-ai](https://github.com/Harsh-07-Raja/repolens-ai)** · AI Codebase RAG & Automated GitHub PR Reviewer (TypeScript, Express, Prisma, pgvector, BullMQ)  
+  <sub>TypeScript</sub>
+- **[joplin-plugin-attachment-audit](https://github.com/Harsh-07-Raja/joplin-plugin-attachment-audit)** · Lightweight TypeScript plugin for Joplin Desktop to detect unavailable, missing, and orphaned attachments  
+  <sub>TypeScript</sub>
+- **[GYM_EXERCISE_EXPLORER](https://github.com/Harsh-07-Raja/GYM_EXERCISE_EXPLORER)** · A dynamic exercise discovery web app built with JS and Fetch API, featuring real-time data filtering, searching, and sorting of 3,000+ workouts.  
+  <sub>CSS</sub>
+- **[tripmate-web](https://github.com/Harsh-07-Raja/tripmate-web)** · Smart travel manager app built for SIH 2025 🚀  
+  <sub>JavaScript</sub>
+
+<details>
+<summary><sub>How to read this</sub></summary>
+
+- **One tile is one day** of the last year, and its height is that day’s contributions. The busiest days are placed at the peaks and quiet days at the beach, so the island is sorted by activity, not by date.
+- The flag marks the best day. Buildings are featured projects, with roofs in the colour of their main language.
+
+<sub>Artwork: original animated SVG, generated by README Templates · template: Islet. Motion stops if your system asks for reduced motion.</sub>
+
+</details>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-end-dark.svg">
+  <img alt="A sailing boat leaving a small lighthouse island. Fair winds. Come back soon." src="./assets/islet-end-light.svg" width="100%">
+</picture>
+</p>
