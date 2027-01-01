@@ -18,9 +18,9 @@
 </picture>
 </p>
 
-#### Open-Source Contributions (`11` merged · `6` open)
+#### Open-Source Contributions (`12` merged · `6` open)
 
-- **[meshery/meshery](https://github.com/meshery/meshery)** *(CNCF)* — **6 merged PRs**: 3 UI ([#27844](https://github.com/meshery/meshery/pull/27844), [#27999](https://github.com/meshery/meshery/pull/27999), [#28010](https://github.com/meshery/meshery/pull/28010)) · 3 Go server ([#28087](https://github.com/meshery/meshery/pull/28087), [#28117](https://github.com/meshery/meshery/pull/28117), [#28125](https://github.com/meshery/meshery/pull/28125))
+- **[meshery/meshery](https://github.com/meshery/meshery)** *(CNCF)* — **7 merged PRs**: 3 UI ([#27844](https://github.com/meshery/meshery/pull/27844), [#27999](https://github.com/meshery/meshery/pull/27999), [#28010](https://github.com/meshery/meshery/pull/28010)) · 4 Go server ([#28087](https://github.com/meshery/meshery/pull/28087), [#28117](https://github.com/meshery/meshery/pull/28117), [#28125](https://github.com/meshery/meshery/pull/28125), [#28153](https://github.com/meshery/meshery/pull/28153))
 - **[HiAi-gg/hiai-observe](https://github.com/HiAi-gg/hiai-observe)** — **5 merged PRs** ([#23](https://github.com/HiAi-gg/hiai-observe/pull/23), [#36](https://github.com/HiAi-gg/hiai-observe/pull/36), [#39](https://github.com/HiAi-gg/hiai-observe/pull/39), [#40](https://github.com/HiAi-gg/hiai-observe/pull/40), [#48](https://github.com/HiAi-gg/hiai-observe/pull/48))
 - **[RocketChat/EmbeddedChat](https://github.com/RocketChat/EmbeddedChat)** — **6 open bug-fix PRs** ([#1595](https://github.com/RocketChat/EmbeddedChat/pull/1595), [#1597](https://github.com/RocketChat/EmbeddedChat/pull/1597), [#1599](https://github.com/RocketChat/EmbeddedChat/pull/1599), [#1620](https://github.com/RocketChat/EmbeddedChat/pull/1620), [#1629](https://github.com/RocketChat/EmbeddedChat/pull/1629), [#1631](https://github.com/RocketChat/EmbeddedChat/pull/1631)) &amp; 6 bug reports
 
