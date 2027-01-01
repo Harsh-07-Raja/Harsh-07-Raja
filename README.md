@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-hero-dark.svg">
-  <img alt="An isometric island for Harsh Raja, made of 365 tiles, one per day of the last year: 142 contributions on 19 active days. The summit is the best day, 22 on 1 January 2027. Buildings stand for repolens-ai, joplin-plugin-attachment-audit, GYM_EXERCISE_EXPLORER, tripmate-web." src="./assets/islet-hero-light.svg" width="100%">
+  <img alt="An isometric island for Harsh Raja, made of 365 tiles, one per day of the last year: 143 contributions on 19 active days. The summit is the best day, 22 on 1 January 2027. Buildings stand for repolens-ai, joplin-plugin-attachment-audit, GYM_EXERCISE_EXPLORER, tripmate-web." src="./assets/islet-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -14,7 +14,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-panel-dark.svg">
-  <img alt="Contributions by month: FEB 0, MAR 5, APR 20, MAY 6, JUN 10, JUL 0, AUG 0, SEP 0, OCT 0, NOV 33, DEC 43, JAN 25. Languages: HTML 39%, TypeScript 33%, JavaScript 23%, CSS 5%." src="./assets/islet-panel-light.svg" width="100%">
+  <img alt="Contributions by month: FEB 0, MAR 5, APR 20, MAY 6, JUN 10, JUL 0, AUG 0, SEP 0, OCT 0, NOV 33, DEC 43, JAN 26. Languages: HTML 39%, TypeScript 33%, JavaScript 23%, CSS 5%." src="./assets/islet-panel-light.svg" width="100%">
 </picture>
 </p>
 

@@ -1,0 +1,25 @@
+{
+  "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
+  "version": 1,
+  "template": "islet",
+  "readmeSha": "9a6ab202fbcddce7cbaf18bd10bf696b966fa73b",
+  "fields": {
+    "name": "Harsh Raja",
+    "headline": "Open-source contributor (Meshery/CNCF) · TypeScript, React, Node.js · Exploring LFX & GSoC",
+    "location": "Haryana, India",
+    "intro": "",
+    "now": "",
+    "website": "https://portfolio-blush-theta-86.vercel.app/",
+    "email": "",
+    "links": [],
+    "sponsorBadge": true,
+    "featured": [
+      "repolens-ai",
+      "joplin-plugin-attachment-audit",
+      "GYM_EXERCISE_EXPLORER",
+      "tripmate-web"
+    ],
+    "sponsorWall": false,
+    "templateData": {}
+  }
+}
