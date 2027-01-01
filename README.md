@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center"><b>Harsh Raja</b><br>Open-source contributor (Meshery/CNCF) · TypeScript, React, Node.js · Exploring LFX &amp; GSoC</p>
+<p align="center"><b>Harsh Raja</b><br>Open-source contributor (Meshery/CNCF) · TypeScript, React, Go, Node.js · Exploring LFX &amp; GSoC</p>
 
 <p align="center"><a href="https://portfolio-blush-theta-86.vercel.app/"><img src="./assets/links/website.svg" alt="portfolio-blush-theta-86.vercel.app" height="28"></a></p>
 
@@ -17,6 +17,12 @@
   <img alt="Contributions by month: FEB 0, MAR 5, APR 20, MAY 6, JUN 10, JUL 0, AUG 0, SEP 0, OCT 0, NOV 33, DEC 43, JAN 26. Languages: HTML 39%, TypeScript 33%, JavaScript 23%, CSS 5%." src="./assets/islet-panel-light.svg" width="100%">
 </picture>
 </p>
+
+#### Open-Source Contributions (`11` merged · `6` open)
+
+- **[meshery/meshery](https://github.com/meshery/meshery)** *(CNCF)* — **6 merged PRs**: 3 UI ([#27844](https://github.com/meshery/meshery/pull/27844), [#27999](https://github.com/meshery/meshery/pull/27999), [#28010](https://github.com/meshery/meshery/pull/28010)) · 3 Go server ([#28087](https://github.com/meshery/meshery/pull/28087), [#28117](https://github.com/meshery/meshery/pull/28117), [#28125](https://github.com/meshery/meshery/pull/28125))
+- **[HiAi-gg/hiai-observe](https://github.com/HiAi-gg/hiai-observe)** — **5 merged PRs** ([#23](https://github.com/HiAi-gg/hiai-observe/pull/23), [#36](https://github.com/HiAi-gg/hiai-observe/pull/36), [#39](https://github.com/HiAi-gg/hiai-observe/pull/39), [#40](https://github.com/HiAi-gg/hiai-observe/pull/40), [#48](https://github.com/HiAi-gg/hiai-observe/pull/48))
+- **[RocketChat/EmbeddedChat](https://github.com/RocketChat/EmbeddedChat)** — **6 open bug-fix PRs** ([#1595](https://github.com/RocketChat/EmbeddedChat/pull/1595), [#1597](https://github.com/RocketChat/EmbeddedChat/pull/1597), [#1599](https://github.com/RocketChat/EmbeddedChat/pull/1599), [#1620](https://github.com/RocketChat/EmbeddedChat/pull/1620), [#1629](https://github.com/RocketChat/EmbeddedChat/pull/1629), [#1631](https://github.com/RocketChat/EmbeddedChat/pull/1631)) &amp; 6 bug reports
 
 #### Landmarks
 
