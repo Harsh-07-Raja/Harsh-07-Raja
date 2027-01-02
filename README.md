@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center"><b>Harsh Raja</b><br>Open-source contributor (Meshery/CNCF) · TypeScript, React, Go, Node.js · Exploring LFX &amp; GSoC</p>
+<p align="center"><b>Harsh Raja</b><br>Open-source contributor (Meshery/CNCF) · TypeScript, React, Go, Node.js</p>
 
 <p align="center"><a href="https://portfolio-blush-theta-86.vercel.app/"><img src="./assets/links/website.svg" alt="portfolio-blush-theta-86.vercel.app" height="28"></a> &nbsp;<a href="https://www.linkedin.com/in/harsh-raja-15baba354/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"></a></p>
 
